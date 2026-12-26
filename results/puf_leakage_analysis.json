@@ -1,0 +1,108 @@
+{
+  "note": "SIMULATION ONLY - synthetic PUF model, not silicon measurements",
+  "code": {
+    "n_bits": 3968,
+    "k_bits": 128,
+    "repetition": 31,
+    "raw_pool_bits": 32768
+  },
+  "entropy_bound": {
+    "helper_data_cost_bits_n_minus_k": 3840,
+    "max_remaining_bits_if_source_is_full_entropy": 128,
+    "previous_public_key_check_bits": 64,
+    "previous_public_key_check_removed": true
+  },
+  "bias_leak": [
+    {
+      "raw_p_one": 0.5,
+      "old_repetition_only": {
+        "mi_bits_per_secret_bit_exact": 0.0,
+        "secret_bit_guess_rate_majority": 0.4991
+      },
+      "current_debiased": {
+        "debiased_p_one_empirical": 0.4992,
+        "mi_bits_per_secret_bit_empirical": 0.0024,
+        "secret_bit_guess_rate_majority": 0.4977,
+        "devices_with_too_few_debiased_bits": 0
+      }
+    },
+    {
+      "raw_p_one": 0.55,
+      "old_repetition_only": {
+        "mi_bits_per_secret_bit_exact": 0.1954,
+        "secret_bit_guess_rate_majority": 0.713
+      },
+      "current_debiased": {
+        "debiased_p_one_empirical": 0.5,
+        "mi_bits_per_secret_bit_empirical": 0.0013,
+        "secret_bit_guess_rate_majority": 0.5004,
+        "devices_with_too_few_debiased_bits": 0
+      }
+    },
+    {
+      "raw_p_one": 0.6,
+      "old_repetition_only": {
+        "mi_bits_per_secret_bit_exact": 0.5654,
+        "secret_bit_guess_rate_majority": 0.8704
+      },
+      "current_debiased": {
+        "debiased_p_one_empirical": 0.4992,
+        "mi_bits_per_secret_bit_empirical": 0.0025,
+        "secret_bit_guess_rate_majority": 0.4939,
+        "devices_with_too_few_debiased_bits": 0
+      }
+    },
+    {
+      "raw_p_one": 0.65,
+      "old_repetition_only": {
+        "mi_bits_per_secret_bit_exact": 0.8393,
+        "secret_bit_guess_rate_majority": 0.9588
+      },
+      "current_debiased": {
+        "debiased_p_one_empirical": 0.4997,
+        "mi_bits_per_secret_bit_empirical": 0.0022,
+        "secret_bit_guess_rate_majority": 0.4979,
+        "devices_with_too_few_debiased_bits": 0
+      }
+    },
+    {
+      "raw_p_one": 0.7,
+      "old_repetition_only": {
+        "mi_bits_per_secret_bit_exact": 0.9609,
+        "secret_bit_guess_rate_majority": 0.9899
+      },
+      "current_debiased": {
+        "debiased_p_one_empirical": 0.5005,
+        "mi_bits_per_secret_bit_empirical": 0.0032,
+        "secret_bit_guess_rate_majority": 0.4998,
+        "devices_with_too_few_debiased_bits": 0
+      }
+    },
+    {
+      "raw_p_one": 0.75,
+      "old_repetition_only": {
+        "mi_bits_per_secret_bit_exact": 0.9943,
+        "secret_bit_guess_rate_majority": 0.999
+      },
+      "current_debiased": {
+        "debiased_p_one_empirical": 0.4997,
+        "mi_bits_per_secret_bit_empirical": 0.002,
+        "secret_bit_guess_rate_majority": 0.5008,
+        "devices_with_too_few_debiased_bits": 0
+      }
+    },
+    {
+      "raw_p_one": 0.8,
+      "old_repetition_only": {
+        "mi_bits_per_secret_bit_exact": 0.9996,
+        "secret_bit_guess_rate_majority": 0.9999
+      },
+      "current_debiased": {
+        "debiased_p_one_empirical": 0.5,
+        "mi_bits_per_secret_bit_empirical": 0.0024,
+        "secret_bit_guess_rate_majority": 0.4994,
+        "devices_with_too_few_debiased_bits": 0
+      }
+    }
+  ]
+}

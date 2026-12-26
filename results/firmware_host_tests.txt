@@ -1,0 +1,19 @@
+PASS public key is 64 bytes
+PASS manifest is 108 bytes
+PASS valid manifest accepted
+PASS tampered signature rejected
+PASS signature from another key rejected
+PASS older version rejected by anti-rollback
+PASS tamper latch blocks verification
+PASS counter read failure fails closed
+PASS modified payload rejected
+PASS truncated manifest rejected
+PASS closed lid and matching mesh stay clear
+PASS secret retained while clear
+PASS open lid latches tamper
+PASS secret wiped on tamper
+PASS release refused after tamper
+PASS mesh mismatch latches tamper
+PASS secret wiped on mesh mismatch
+PASS unarmed mesh fails closed
+18 checks, 0 failures

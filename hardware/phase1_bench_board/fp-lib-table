@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Phase1")(type "KiCad")(uri "${KIPRJMOD}/Phase1.pretty")(options "")(descr "Project footprints: PCB loop antenna"))
+)

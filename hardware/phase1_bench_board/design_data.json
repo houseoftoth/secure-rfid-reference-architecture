@@ -1,0 +1,1148 @@
+{
+ "components": [
+  {
+   "ref": "J1",
+   "lib": "Connector.kicad_sym",
+   "sym": "USB_C_Receptacle",
+   "value": "USB-C receptacle (USB 2.0)",
+   "fp": "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+   "pins": {
+    "A1": "GND",
+    "A12": "GND",
+    "B1": "GND",
+    "B12": "GND",
+    "S1": "GND",
+    "A4": "+5V",
+    "A9": "+5V",
+    "B4": "+5V",
+    "B9": "+5V",
+    "A5": "CC1",
+    "B5": "CC2",
+    "A6": "USB_DP_CONN",
+    "B6": "USB_DP_CONN",
+    "A7": "USB_DM_CONN",
+    "B7": "USB_DM_CONN",
+    "A2": null,
+    "A3": null,
+    "B2": null,
+    "B3": null,
+    "A8": null,
+    "B8": null,
+    "A10": null,
+    "A11": null,
+    "B10": null,
+    "B11": null
+   },
+   "group": "power"
+  },
+  {
+   "ref": "R1",
+   "lib": "Device.kicad_sym",
+   "sym": "R",
+   "value": "5.1k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "CC1",
+    "2": "GND"
+   },
+   "group": "power"
+  },
+  {
+   "ref": "R2",
+   "lib": "Device.kicad_sym",
+   "sym": "R",
+   "value": "5.1k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "CC2",
+    "2": "GND"
+   },
+   "group": "power"
+  },
+  {
+   "ref": "D1",
+   "lib": "Power_Protection.kicad_sym",
+   "sym": "USBLC6-2P6",
+   "value": "USBLC6-2SC6",
+   "fp": "Package_TO_SOT_SMD:SOT-23-6",
+   "pins": {
+    "1": "USB_DM_CONN",
+    "6": "USB_DM_CONN",
+    "3": "USB_DP_CONN",
+    "4": "USB_DP_CONN",
+    "5": "+5V",
+    "2": "GND"
+   },
+   "group": "power"
+  },
+  {
+   "ref": "U4",
+   "lib": "Regulator_Linear.kicad_sym",
+   "sym": "AP2112K-3.3",
+   "value": "AP2112K-3.3",
+   "fp": "Package_TO_SOT_SMD:SOT-23-5",
+   "pins": {
+    "1": "+5V",
+    "3": "+5V",
+    "2": "GND",
+    "4": null,
+    "5": "+3V3"
+   },
+   "group": "power"
+  },
+  {
+   "ref": "C1",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "1uF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+5V",
+    "2": "GND"
+   },
+   "group": "power"
+  },
+  {
+   "ref": "C2",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "1uF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "power"
+  },
+  {
+   "ref": "FB1",
+   "lib": "Device.kicad_sym",
+   "sym": "FerriteBead",
+   "value": "600R@100MHz",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "VDDA"
+   },
+   "group": "power"
+  },
+  {
+   "ref": "U1",
+   "lib": "Phase1",
+   "sym": "LPC55S69JBD64",
+   "value": "LPC55S69JBD64",
+   "fp": "Package_QFP:HTQFP-64-1EP_10x10mm_P0.5mm_EP8x8mm",
+   "pins": {
+    "8": "+3V3",
+    "16": "+3V3",
+    "43": "+3V3",
+    "54": "+3V3",
+    "32": "+3V3",
+    "33": "+3V3",
+    "9": "VDDA",
+    "10": "VDDA",
+    "11": "GND",
+    "30": "GND",
+    "65": "GND",
+    "28": "DCDC_FB",
+    "29": "DCDC_FB",
+    "31": "DCDC_LX",
+    "61": "+3V3",
+    "64": "GND",
+    "62": "USB_DP_CONN",
+    "63": "USB_DM_CONN",
+    "27": "+3V3",
+    "22": "GND",
+    "26": "GND",
+    "23": null,
+    "24": null,
+    "25": null,
+    "20": "GND",
+    "19": null,
+    "34": "GND",
+    "35": null,
+    "21": "RESETN",
+    "56": "ISP_PIO0_5",
+    "5": "SWDIO",
+    "6": "SWCLK",
+    "46": "SE_SDA",
+    "47": "SE_SCL",
+    "41": "NFC_SCK",
+    "42": "NFC_MISO",
+    "40": "NFC_MOSI",
+    "36": "NFC_CS",
+    "2": "NFC_IRQ",
+    "1": "UWB_SCK",
+    "17": "UWB_MOSI",
+    "37": "UWB_MISO",
+    "38": "UWB_CS",
+    "58": "UWB_IRQ",
+    "48": "UWB_RST",
+    "60": "RS485_TX",
+    "59": "RS485_RX",
+    "44": "RS485_DE",
+    "14": "TAMPER_LID",
+    "7": "TAMPER_MESH_SENSE",
+    "3": "TAMPER_MESH_DRIVE",
+    "12": "LED_STATUS",
+    "13": "LED_DENY",
+    "4": "EXP_GPIO1",
+    "15": "EXP_GPIO2",
+    "18": null,
+    "39": null,
+    "45": null,
+    "49": null,
+    "50": null,
+    "51": null,
+    "52": null,
+    "53": null,
+    "55": null,
+    "57": null
+   },
+   "group": "mcu"
+  },
+  {
+   "ref": "C3",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "mcu"
+  },
+  {
+   "ref": "C4",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "mcu"
+  },
+  {
+   "ref": "C5",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "mcu"
+  },
+  {
+   "ref": "C6",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "mcu"
+  },
+  {
+   "ref": "C7",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "VDDA",
+    "2": "GND"
+   },
+   "group": "mcu"
+  },
+  {
+   "ref": "L1",
+   "lib": "Device.kicad_sym",
+   "sym": "L",
+   "value": "4.7uH",
+   "fp": "Inductor_SMD:L_0805_2012Metric",
+   "pins": {
+    "1": "DCDC_LX",
+    "2": "DCDC_FB"
+   },
+   "group": "mcu"
+  },
+  {
+   "ref": "C8",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "22uF",
+   "fp": "Capacitor_SMD:C_0805_2012Metric",
+   "pins": {
+    "1": "DCDC_FB",
+    "2": "GND"
+   },
+   "group": "mcu"
+  },
+  {
+   "ref": "C9",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "22uF",
+   "fp": "Capacitor_SMD:C_0805_2012Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "mcu"
+  },
+  {
+   "ref": "C10",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "mcu"
+  },
+  {
+   "ref": "C11",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "47pF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "mcu"
+  },
+  {
+   "ref": "R3",
+   "lib": "Device.kicad_sym",
+   "sym": "R",
+   "value": "10k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "RESETN"
+   },
+   "group": "mcu"
+  },
+  {
+   "ref": "SW3",
+   "lib": "Switch.kicad_sym",
+   "sym": "SW_Push",
+   "value": "RESET",
+   "fp": "Button_Switch_SMD:Panasonic_EVQPUJ_EVQPUA",
+   "pins": {
+    "1": "RESETN",
+    "2": "GND"
+   },
+   "group": "mcu"
+  },
+  {
+   "ref": "R4",
+   "lib": "Device.kicad_sym",
+   "sym": "R",
+   "value": "10k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "ISP_PIO0_5"
+   },
+   "group": "mcu"
+  },
+  {
+   "ref": "JP1",
+   "lib": "Jumper.kicad_sym",
+   "sym": "Jumper_2_Open",
+   "value": "ISP (close for ROM ISP)",
+   "fp": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+   "pins": {
+    "1": "ISP_PIO0_5",
+    "2": "GND"
+   },
+   "group": "mcu"
+  },
+  {
+   "ref": "J3",
+   "lib": "Connector_Generic.kicad_sym",
+   "sym": "Conn_02x05_Odd_Even",
+   "value": "SWD Cortex debug (1.27mm)",
+   "fp": "Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical",
+   "pins": {
+    "1": "+3V3",
+    "2": "SWDIO",
+    "3": "GND",
+    "4": "SWCLK",
+    "5": "GND",
+    "6": null,
+    "7": null,
+    "8": null,
+    "9": "GND",
+    "10": "RESETN"
+   },
+   "group": "mcu"
+  },
+  {
+   "ref": "R5",
+   "lib": "Device.kicad_sym",
+   "sym": "R",
+   "value": "1k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "LED_STATUS",
+    "2": "LED_STATUS_A"
+   },
+   "group": "mcu"
+  },
+  {
+   "ref": "D2",
+   "lib": "Device.kicad_sym",
+   "sym": "LED",
+   "value": "green",
+   "fp": "LED_SMD:LED_0603_1608Metric",
+   "pins": {
+    "1": "GND",
+    "2": "LED_STATUS_A"
+   },
+   "group": "mcu"
+  },
+  {
+   "ref": "R6",
+   "lib": "Device.kicad_sym",
+   "sym": "R",
+   "value": "1k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "LED_DENY",
+    "2": "LED_DENY_A"
+   },
+   "group": "mcu"
+  },
+  {
+   "ref": "D3",
+   "lib": "Device.kicad_sym",
+   "sym": "LED",
+   "value": "red",
+   "fp": "LED_SMD:LED_0603_1608Metric",
+   "pins": {
+    "1": "GND",
+    "2": "LED_DENY_A"
+   },
+   "group": "mcu"
+  },
+  {
+   "ref": "U2",
+   "lib": "Security.kicad_sym",
+   "sym": "ATECC608B-MAHDA",
+   "value": "ATECC608B-MAHDA",
+   "fp": "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.3x1.5mm",
+   "pins": {
+    "1": null,
+    "2": null,
+    "3": null,
+    "7": null,
+    "4": "GND",
+    "9": "GND",
+    "8": "+3V3",
+    "5": "SE_SDA",
+    "6": "SE_SCL"
+   },
+   "group": "se"
+  },
+  {
+   "ref": "C12",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "se"
+  },
+  {
+   "ref": "R7",
+   "lib": "Device.kicad_sym",
+   "sym": "R",
+   "value": "4.7k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "SE_SDA"
+   },
+   "group": "se"
+  },
+  {
+   "ref": "R8",
+   "lib": "Device.kicad_sym",
+   "sym": "R",
+   "value": "4.7k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "SE_SCL"
+   },
+   "group": "se"
+  },
+  {
+   "ref": "U3",
+   "lib": "RF_NFC.kicad_sym",
+   "sym": "ST25R3911B-AQW",
+   "value": "ST25R3911B (NFC reader IC)",
+   "fp": "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm",
+   "pins": {
+    "1": "+3V3",
+    "8": "+3V3",
+    "3": "NFC_VSP_D",
+    "7": "NFC_VSP_A",
+    "9": "NFC_VSP_RF",
+    "26": "GND",
+    "12": "GND",
+    "6": "GND",
+    "21": "GND",
+    "33": "GND",
+    "29": "NFC_MISO",
+    "30": "NFC_MOSI",
+    "31": "NFC_SCK",
+    "32": "NFC_CS",
+    "27": "NFC_IRQ",
+    "28": null,
+    "5": "NFC_XTI",
+    "4": "NFC_XTO",
+    "25": null,
+    "2": null,
+    "10": "NFC_RFO1",
+    "11": "NFC_RFO2",
+    "22": "NFC_RFI1",
+    "23": "NFC_RFI2",
+    "24": "NFC_AGD",
+    "13": null,
+    "14": null,
+    "15": null,
+    "16": null,
+    "17": null,
+    "18": null,
+    "19": null,
+    "20": null
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "Y1",
+   "lib": "Device.kicad_sym",
+   "sym": "Crystal_GND24",
+   "value": "27.12MHz CL=10pF",
+   "fp": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+   "pins": {
+    "1": "NFC_XTI",
+    "3": "NFC_XTO",
+    "2": "GND",
+    "4": "GND"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C19",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "15pF C0G",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "NFC_XTI",
+    "2": "GND"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C20",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "15pF C0G",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "NFC_XTO",
+    "2": "GND"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C13",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C14",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C16",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "2.2uF",
+   "fp": "Capacitor_SMD:C_0805_2012Metric",
+   "pins": {
+    "1": "NFC_VSP_D",
+    "2": "GND"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C17",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "2.2uF",
+   "fp": "Capacitor_SMD:C_0805_2012Metric",
+   "pins": {
+    "1": "NFC_VSP_A",
+    "2": "GND"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C18",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "2.2uF",
+   "fp": "Capacitor_SMD:C_0805_2012Metric",
+   "pins": {
+    "1": "NFC_VSP_RF",
+    "2": "GND"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C21",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "10nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "NFC_VSP_D",
+    "2": "GND"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C22",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "10nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "NFC_VSP_A",
+    "2": "GND"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C23",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "10nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "NFC_VSP_RF",
+    "2": "GND"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C24",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "1uF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "NFC_AGD",
+    "2": "GND"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C25",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "10nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "NFC_AGD",
+    "2": "GND"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "L2",
+   "lib": "Device.kicad_sym",
+   "sym": "L",
+   "value": "270nH",
+   "fp": "Inductor_SMD:L_0603_1608Metric",
+   "pins": {
+    "1": "NFC_RFO1",
+    "2": "NFC_EMC1"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "L3",
+   "lib": "Device.kicad_sym",
+   "sym": "L",
+   "value": "270nH",
+   "fp": "Inductor_SMD:L_0603_1608Metric",
+   "pins": {
+    "1": "NFC_RFO2",
+    "2": "NFC_EMC2"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C26",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "680pF C0G",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "NFC_EMC1",
+    "2": "GND"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C27",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "680pF C0G",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "NFC_EMC2",
+    "2": "GND"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C28",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "68pF C0G",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "NFC_EMC1",
+    "2": "NFC_ANT1"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C29",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "10pF C0G",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "NFC_EMC1",
+    "2": "NFC_ANT1"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C30",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "68pF C0G",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "NFC_EMC2",
+    "2": "NFC_ANT2"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C31",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "10pF C0G",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "NFC_EMC2",
+    "2": "NFC_ANT2"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C32",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "390pF C0G",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "NFC_ANT1",
+    "2": "GND"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C33",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "47pF C0G",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "NFC_ANT1",
+    "2": "GND"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C34",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "390pF C0G",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "NFC_ANT2",
+    "2": "GND"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C35",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "47pF C0G",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "NFC_ANT2",
+    "2": "GND"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "R13",
+   "lib": "Device.kicad_sym",
+   "sym": "R",
+   "value": "0R",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "NFC_ANT1",
+    "2": "NFC_LOOP1"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "R14",
+   "lib": "Device.kicad_sym",
+   "sym": "R",
+   "value": "0R",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "NFC_ANT2",
+    "2": "NFC_LOOP2"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C36",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "10pF C0G",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "NFC_ANT1",
+    "2": "NFC_RFI1"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C37",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "82pF C0G",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "NFC_RFI1",
+    "2": "GND"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C38",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "10pF C0G",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "NFC_ANT2",
+    "2": "NFC_RFI2"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "C39",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "82pF C0G",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "NFC_RFI2",
+    "2": "GND"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "AE1",
+   "lib": "Device.kicad_sym",
+   "sym": "Antenna_Loop",
+   "value": "PCB loop antenna 2 turns 40x50mm",
+   "fp": "Phase1:NFC_Loop_Antenna_2turn_40x50mm",
+   "pins": {
+    "1": "NFC_LOOP1",
+    "2": "NFC_LOOP2"
+   },
+   "group": "nfc"
+  },
+  {
+   "ref": "U6",
+   "lib": "RF_Module.kicad_sym",
+   "sym": "DWM1000",
+   "value": "DWM3000 UWB module",
+   "fp": "RF_Module:DWM1000",
+   "pins": {
+    "1": null,
+    "2": "UWB_WAKEUP",
+    "3": "UWB_RST",
+    "4": null,
+    "5": "+3V3",
+    "6": "+3V3",
+    "7": "+3V3",
+    "8": "GND",
+    "9": null,
+    "10": null,
+    "11": null,
+    "12": null,
+    "13": null,
+    "14": null,
+    "15": null,
+    "16": "GND",
+    "17": "UWB_CS",
+    "18": "UWB_MOSI",
+    "19": "UWB_MISO",
+    "20": "UWB_SCK",
+    "21": "GND",
+    "22": "UWB_IRQ",
+    "23": "GND",
+    "24": "GND"
+   },
+   "group": "uwb"
+  },
+  {
+   "ref": "R15",
+   "lib": "Device.kicad_sym",
+   "sym": "R",
+   "value": "100k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "UWB_IRQ",
+    "2": "GND"
+   },
+   "group": "uwb"
+  },
+  {
+   "ref": "R16",
+   "lib": "Device.kicad_sym",
+   "sym": "R",
+   "value": "0R (WAKEUP to GND, unused)",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "UWB_WAKEUP",
+    "2": "GND"
+   },
+   "group": "uwb"
+  },
+  {
+   "ref": "C40",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "uwb"
+  },
+  {
+   "ref": "C41",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "10uF",
+   "fp": "Capacitor_SMD:C_0805_2012Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "uwb"
+  },
+  {
+   "ref": "U5",
+   "lib": "Phase1",
+   "sym": "MAX3485",
+   "value": "MAX3485 (3.3V RS-485)",
+   "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+   "pins": {
+    "1": "RS485_RX",
+    "2": "RS485_DE_N",
+    "3": "RS485_DE",
+    "4": "RS485_TX",
+    "8": "+3V3",
+    "5": "GND",
+    "6": "RS485_A",
+    "7": "RS485_B"
+   },
+   "group": "rs485"
+  },
+  {
+   "ref": "R9",
+   "lib": "Device.kicad_sym",
+   "sym": "R",
+   "value": "10k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "RS485_DE_N",
+    "2": "GND"
+   },
+   "group": "rs485"
+  },
+  {
+   "ref": "C15",
+   "lib": "Device.kicad_sym",
+   "sym": "C",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "group": "rs485"
+  },
+  {
+   "ref": "R10",
+   "lib": "Device.kicad_sym",
+   "sym": "R",
+   "value": "120R",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "RS485_A",
+    "2": "RS485_TERM"
+   },
+   "group": "rs485"
+  },
+  {
+   "ref": "JP2",
+   "lib": "Jumper.kicad_sym",
+   "sym": "Jumper_2_Open",
+   "value": "RS-485 termination enable",
+   "fp": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+   "pins": {
+    "1": "RS485_TERM",
+    "2": "RS485_B"
+   },
+   "group": "rs485"
+  },
+  {
+   "ref": "J2",
+   "lib": "Connector_Generic.kicad_sym",
+   "sym": "Conn_01x03",
+   "value": "OSDP RS-485 (A, B, GND)",
+   "fp": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-3-3.5-H_1x03_P3.50mm_Horizontal",
+   "pins": {
+    "1": "RS485_A",
+    "2": "RS485_B",
+    "3": "GND"
+   },
+   "group": "rs485"
+  },
+  {
+   "ref": "SW1",
+   "lib": "Switch.kicad_sym",
+   "sym": "SW_Push",
+   "value": "Lid/case tamper switch",
+   "fp": "Button_Switch_SMD:Panasonic_EVQPUJ_EVQPUA",
+   "pins": {
+    "1": "TAMPER_LID",
+    "2": "GND"
+   },
+   "group": "tamper"
+  },
+  {
+   "ref": "R11",
+   "lib": "Device.kicad_sym",
+   "sym": "R",
+   "value": "100k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "TAMPER_LID"
+   },
+   "group": "tamper"
+  },
+  {
+   "ref": "J6",
+   "lib": "Connector_Generic.kicad_sym",
+   "sym": "Conn_01x02",
+   "value": "Tamper mesh loop connector",
+   "fp": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+   "pins": {
+    "1": "TAMPER_MESH_DRIVE",
+    "2": "TAMPER_MESH_SENSE"
+   },
+   "group": "tamper"
+  },
+  {
+   "ref": "R12",
+   "lib": "Device.kicad_sym",
+   "sym": "R",
+   "value": "100k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "TAMPER_MESH_SENSE"
+   },
+   "group": "tamper"
+  },
+  {
+   "ref": "J7",
+   "lib": "Connector_Generic.kicad_sym",
+   "sym": "Conn_01x04",
+   "value": "Expansion (3V3, GPIO1, GPIO2, GND)",
+   "fp": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+   "pins": {
+    "1": "+3V3",
+    "2": "EXP_GPIO1",
+    "3": "EXP_GPIO2",
+    "4": "GND"
+   },
+   "group": "exp"
+  }
+ ]
+}

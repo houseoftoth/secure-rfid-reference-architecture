@@ -1,0 +1,100 @@
+{
+  "notice": "SIMULATION ONLY - protocol-logic model, not hardware validation.",
+  "python": "3.13.5",
+  "scenarios": [
+    {
+      "scenario": "SKU 2 normal tap at 0.5 m (simulated PUF noise 8%)",
+      "expected": "GRANT/RELEASE",
+      "actual": "GRANT/RELEASE",
+      "detail": "access_granted; osdp_RAW forwarded=yes; est. distance 0.50 m",
+      "as_expected": true
+    },
+    {
+      "scenario": "Rotating privacy identifiers across 3 sessions",
+      "expected": "GRANT/RELEASE",
+      "actual": "GRANT/RELEASE",
+      "detail": "pseudonyms: a3514263b3c3..., 6b875c7283d6..., 75085445382c...",
+      "as_expected": true
+    },
+    {
+      "scenario": "Replay of a captured earlier session",
+      "expected": "DENY",
+      "actual": "DENY",
+      "detail": "tag_authentication_failed",
+      "as_expected": true
+    },
+    {
+      "scenario": "SKU 2 tap at 3.0 m (outside 1.5 m target)",
+      "expected": "DENY",
+      "actual": "DENY",
+      "detail": "distance_bounding_failed:round_trip_time_exceeds_ceiling; osdp_RAW forwarded=False",
+      "as_expected": true
+    },
+    {
+      "scenario": "Interrupted tap, then resynchronisation on next tap",
+      "expected": "GRANT/RELEASE",
+      "actual": "GRANT/RELEASE",
+      "detail": "resync flag=True; access_granted",
+      "as_expected": true
+    },
+    {
+      "scenario": "Tampered PUF helper data",
+      "expected": "DENY",
+      "actual": "DENY",
+      "detail": "credential_reconstruction_failed:enrollment record signature invalid",
+      "as_expected": true
+    },
+    {
+      "scenario": "Revoked SKU 2 credential",
+      "expected": "DENY",
+      "actual": "DENY",
+      "detail": "credential_revoked; osdp_RAW forwarded=False",
+      "as_expected": true
+    },
+    {
+      "scenario": "SKU 8 normal release (platform OK, signed model v3, SKU 7 + PIN)",
+      "expected": "GRANT/RELEASE",
+      "actual": "GRANT/RELEASE",
+      "detail": "released",
+      "as_expected": true
+    },
+    {
+      "scenario": "Tampered model weights",
+      "expected": "DENY",
+      "actual": "DENY",
+      "detail": "model_weights_digest_mismatch",
+      "as_expected": true
+    },
+    {
+      "scenario": "Rollback to older, validly signed model v2 (minimum v3)",
+      "expected": "DENY",
+      "actual": "DENY",
+      "detail": "model_rollback_below_minimum_version",
+      "as_expected": true
+    },
+    {
+      "scenario": "Modified kernel measurement",
+      "expected": "DENY",
+      "actual": "DENY",
+      "detail": "platform_measurement_mismatch:kernel",
+      "as_expected": true
+    },
+    {
+      "scenario": "Wrong operator PIN",
+      "expected": "DENY",
+      "actual": "DENY",
+      "detail": "operator_authentication_failed:pin_required_or_missing",
+      "as_expected": true
+    },
+    {
+      "scenario": "Operator token 4.0 m from SKU 8 panel",
+      "expected": "DENY",
+      "actual": "DENY",
+      "detail": "operator_authentication_failed:distance_bounding_failed:round_trip_time_exceeds_ceiling",
+      "as_expected": true
+    }
+  ],
+  "all_as_expected": true,
+  "attestation_receipt_chain_valid": true,
+  "attestation_receipts": 6
+}

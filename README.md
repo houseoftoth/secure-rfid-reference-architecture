@@ -2,6 +2,22 @@
 
 An open invention project for advancing secure technology.
 
+## Concept illustrations
+
+The three images below are **concept illustrations** of the planned Phase-1 products. They are design artwork, not photographs of built devices. None of these products has been manufactured.
+
+**SKU 7 LocalCore** — concept illustration, not a built device.
+
+![SKU 7 LocalCore concept illustration, not a built device](images/sku7-localcore-concept.jpg)
+
+**SKU 2 GovWorker card and reader** — concept illustration, not a built device.
+
+![SKU 2 GovWorker card and reader concept illustration, not a built device](images/sku2-govworker-concept.jpg)
+
+**SKU 8 AirGap Node Attestor** — concept illustration, not a built device.
+
+![SKU 8 AirGap Node Attestor concept illustration, not a built device](images/sku8-airgap-concept.jpg)
+
 This repository shares a reference architecture for hardware-rooted security: silicon PUF identity, proximity checks against relay attacks, privacy-preserving rotating identifiers, and a local release gate for air-gapped AI. The goal is invention and security in the new technology revolution: to put a clear, testable design in the open so engineers, researchers and students can study it, test it, criticise it and improve it.
 
 **SIMULATION AND UNBUILT DESIGN ONLY.** This repository contains:
@@ -62,6 +78,7 @@ hardware/               unbuilt KiCad bench board, routed PCB, BOM, datasheet li
 firmware/               defensive firmware, host tests, and notes (compiled for link check, not flashed)
 docs/                   threats/mitigations, lab test plan, engineering plan, verification log
 report/                 PDF report
+images/                 concept illustrations of the three Phase-1 products (not built devices)
 ```
 
 ## Hardware (unbuilt)
